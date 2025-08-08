@@ -32,7 +32,9 @@ If your fine with using other downloaders, you probably won't need this.
 
 ### Install
 
-Install with cargo:
+You need to have [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [ffmpeg](https://ffmpeg.org/) installed and available in your path.
+
+Then install with cargo:
 
 ```sh
 cargo install --git https://github.com/MoritzRS/music-manager
